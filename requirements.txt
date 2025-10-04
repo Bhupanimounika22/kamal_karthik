@@ -1,0 +1,21 @@
+# CCTV Image Deblurring System Requirements
+# Core ML and Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.21.0
+pillow>=9.0.0
+
+# Web Framework
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Data Processing
+pandas>=1.5.0
+tqdm>=4.64.0
+
+# Image Processing
+opencv-python>=4.7.0
+
+# Utilities
+python-dateutil>=2.8.0
+pytz>=2023.3
